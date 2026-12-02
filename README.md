@@ -14,11 +14,14 @@ Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, exp
 ## 🛠️ Tecnologias
 
 <!-- Ajusta esta lista ao que realmente usas. Ícones em https://shields.io e https://simpleicons.org -->
+<kbd>![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=Python&logoColor=ffdd54)</kbd>
+<kbd>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</kbd>
 <kbd>![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)</kbd>
+<kbd>![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)</kbd>
+<kbd>![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)</kbd>
 <kbd>![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white)</kbd>
 <kbd>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</kbd>
 <kbd>![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</kbd>
-<kbd>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</kbd>
 <kbd>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)</kbd>
 
 <br>
@@ -35,6 +38,7 @@ Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, exp
 ## 📬 Contacto
 
 [<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
+[<kbd>![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/ntJY7cnc7T)
 
 Fala comigo para colaborações, dúvidas ou só para conversar!
 
