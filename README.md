@@ -1,16 +1,43 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**pedro-david-oliveira/pedro-david-oliveira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Olá 👋, sou o Pedro Oliveira
 
-Here are some ideas to get you started:
+Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Website](https://img.shields.io/badge/Website-pedro--oliveira.dev-6EA8FE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedro-oliveira.dev)
+[![YouTube](https://img.shields.io/badge/YouTube-TTech%20Inc-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ttech_/videos)
+
+</div>
+
+<br>
+
+## 🛠️ Tecnologias
+
+<!-- Ajusta esta lista ao que realmente usas. Ícones em https://shields.io e https://simpleicons.org -->
+<kbd>![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)</kbd>
+<kbd>![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white)</kbd>
+<kbd>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</kbd>
+<kbd>![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</kbd>
+<kbd>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</kbd>
+<kbd>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)</kbd>
+
+<br>
+
+## 📬 Contacto
+
+[<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
+
+
+[<kbd>![Cartão do Discord](https://cards.squareweb.app/api/1050445012955045979?buttonText=Entrar&membersText=membros)</kbd>](https://discord.gg/ntJY7cnc7T)
+
+Fala comigo para colaborações, dúvidas ou só para conversar!
+
+<br>
+
+## 🐍 Histórico no Github
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
+  <img alt="Cobra a comer as contribuições do GitHub" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
+</picture>
