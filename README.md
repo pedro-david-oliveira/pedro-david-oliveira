@@ -26,8 +26,8 @@ Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, exp
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=pedro-david-oliveira&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-pt" />
-  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedro-david-oliveira&layout=compact&theme=tokyonight&langs_count=8&custom_title=Linguagens" />
+  <img height="180" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" alt="Linguagens mais usadas nos commits" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <br>

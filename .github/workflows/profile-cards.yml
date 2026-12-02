@@ -1,0 +1,23 @@
+# Gera os cartões de estatísticas e guarda-os na pasta profile-summary-card-output do repositório.
+name: Gerar cartões de estatísticas
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # uma vez por dia
+  workflow_dispatch:       # permite correr à mão no separador Actions
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    name: generate-github-profile-summary-cards
+    steps:
+      - uses: actions/checkout@v4
+      - uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          BRANCH_NAME: "main"
