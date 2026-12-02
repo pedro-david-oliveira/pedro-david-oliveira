@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá 👋, sou o Pedro Oliveira
+# Olá 👋, sou o Pedro.
 
 Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
 
@@ -23,12 +23,18 @@ Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, exp
 
 <br>
 
+## 📊 Estatísticas
+
+<p align="center">
+  <img height="180" alt="Estatísticas do GitHub" src="https://github-readme-stats.vercel.app/api?username=pedro-david-oliveira&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-pt" />
+  <img height="180" alt="Linguagens mais usadas" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedro-david-oliveira&layout=compact&theme=tokyonight&langs_count=8&custom_title=Linguagens" />
+</p>
+
+<br>
+
 ## 📬 Contacto
 
 [<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
-
-
-[<kbd>![Cartão do Discord](https://cards.squareweb.app/api/1050445012955045979?buttonText=Entrar&membersText=membros)</kbd>](https://discord.gg/ntJY7cnc7T)
 
 Fala comigo para colaborações, dúvidas ou só para conversar!
 
