@@ -38,7 +38,7 @@ Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, exp
 ## 📬 Contacto
 
 [<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
-[<kbd>![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/ntJY7cnc7T)
+[<kbd>![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/xKfcxPGaPN)
 
 Fala comigo para colaborações, dúvidas ou só para conversar!
 
