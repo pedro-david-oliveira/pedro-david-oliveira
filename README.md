@@ -1,8 +1,8 @@
 <div align="center">
 
-# Olá 👋, sou o Pedro.
+# Olá, sou o Pedro 👋
 
-Chamo-me Pedro 👋. Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
+Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
 
 [![Website](https://img.shields.io/badge/Website-pedro--oliveira.dev-6EA8FE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedro-oliveira.dev)
 [![YouTube](https://img.shields.io/badge/YouTube-TTech%20Inc-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ttech_/videos)
