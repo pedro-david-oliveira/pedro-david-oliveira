@@ -52,6 +52,8 @@ Get in touch for collaborations, questions or just to chat!
   <img alt="Snake eating the GitHub contributions" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
 </picture>
 
+<br>
+
 <details>
 <summary><b>🇵🇹 Ler em Português</b></summary>
 
