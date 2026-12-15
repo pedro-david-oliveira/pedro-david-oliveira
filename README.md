@@ -7,26 +7,6 @@ This space presents my professional identity, experience, strategic vision and c
 [![Website](https://img.shields.io/badge/Website-pedro--oliveira.dev-6EA8FE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedro-oliveira.dev)
 [![YouTube](https://img.shields.io/badge/YouTube-TTech%20Inc-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ttech_/videos)
 
-<details>
-<summary><b>🇵🇹 Ler em Português</b></summary>
-
-<br>
-
-## Olá, sou o Pedro 👋
-
-Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
-
-**🛠️ Tecnologias** · Python, JavaScript, Lua, C, C++, C#, HTML5, CSS3, Git
-
-**📬 Contacto** · Fala comigo para colaborações, dúvidas ou só para conversar!
-
-[![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@pedro-oliveira.dev)
-[![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xKfcxPGaPN)
-
-**📊 Estatísticas** e **🐍 Histórico no Github** · ver abaixo ⬇️
-
-</details>
-
 </div>
 
 <br>
@@ -71,3 +51,23 @@ Get in touch for collaborations, questions or just to chat!
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
   <img alt="Snake eating the GitHub contributions" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
 </picture>
+
+<details>
+<summary><b>🇵🇹 Ler em Português</b></summary>
+
+<br>
+
+## Olá, sou o Pedro 👋
+
+Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
+
+**🛠️ Tecnologias** · Python, JavaScript, Lua, C, C++, C#, HTML5, CSS3, Git
+
+**📬 Contacto** · Fala comigo para colaborações, dúvidas ou só para conversar!
+
+[![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@pedro-oliveira.dev)
+[![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xKfcxPGaPN)
+
+**📊 Estatísticas** e **🐍 Histórico no Github** · ver acima ⬆️
+
+</details>
