@@ -1,8 +1,13 @@
 <div align="center">
 
-# Olá, sou o Pedro 👋
+[![English](https://img.shields.io/badge/🇬🇧-English-6EA8FE?style=for-the-badge)](README.md)
+[![Português](https://img.shields.io/badge/🇵🇹-Português-30363D?style=for-the-badge)](README.pt.md)
 
-Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
+<br>
+
+# Hi, I'm Pedro 👋
+
+This space presents my professional identity, experience, strategic vision and contributions across several areas.
 
 [![Website](https://img.shields.io/badge/Website-pedro--oliveira.dev-6EA8FE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedro-oliveira.dev)
 [![YouTube](https://img.shields.io/badge/YouTube-TTech%20Inc-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ttech_/videos)
@@ -11,9 +16,9 @@ Este espaço apresenta a minha identidade profissional, experiência, visão est
 
 <br>
 
-## 🛠️ Tecnologias
+## 🛠️ Technologies
 
-<!-- Ajusta esta lista ao que realmente usas. Ícones em https://shields.io e https://simpleicons.org -->
+<!-- Adjust this list to what you actually use. Icons at https://shields.io and https://simpleicons.org -->
 <kbd>![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=Python&logoColor=ffdd54)</kbd>
 <kbd>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</kbd>
 <kbd>![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)</kbd>
@@ -26,28 +31,28 @@ Este espaço apresenta a minha identidade profissional, experiência, visão est
 
 <br>
 
-## 📊 Estatísticas
+## 📊 Stats
 
 <p align="center">
-  <img height="180" alt="Estatísticas do GitHub" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="180" alt="Linguagens mais usadas nos commits" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+  <img height="180" alt="GitHub stats" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" alt="Most used languages in commits" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
 </p>
 
 <br>
 
-## 📬 Contacto
+## 📬 Contact
 
 [<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
-[<kbd>![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/xKfcxPGaPN)
+[<kbd>![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/xKfcxPGaPN)
 
-Fala comigo para colaborações, dúvidas ou só para conversar!
+Get in touch for collaborations, questions or just to chat!
 
 <br>
 
-## 🐍 Histórico no Github
+## 🐍 GitHub History
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
-  <img alt="Cobra a comer as contribuições do GitHub" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
+  <img alt="Snake eating the GitHub contributions" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
 </picture>
