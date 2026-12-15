@@ -1,16 +1,31 @@
 <div align="center">
 
-[![English](https://img.shields.io/badge/🇬🇧-English-6EA8FE?style=for-the-badge)](README.md)
-[![Português](https://img.shields.io/badge/🇵🇹-Português-30363D?style=for-the-badge)](README.pt.md)
-
-<br>
-
 # Hi, I'm Pedro 👋
 
 This space presents my professional identity, experience, strategic vision and contributions across several areas.
 
 [![Website](https://img.shields.io/badge/Website-pedro--oliveira.dev-6EA8FE?style=for-the-badge&logo=googlechrome&logoColor=white)](https://pedro-oliveira.dev)
 [![YouTube](https://img.shields.io/badge/YouTube-TTech%20Inc-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ttech_/videos)
+
+<details>
+<summary><b>🇵🇹 Ler em Português</b></summary>
+
+<br>
+
+## Olá, sou o Pedro 👋
+
+Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
+
+**🛠️ Tecnologias** · Python, JavaScript, Lua, C, C++, C#, HTML5, CSS3, Git
+
+**📬 Contacto** · Fala comigo para colaborações, dúvidas ou só para conversar!
+
+[![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contacto@pedro-oliveira.dev)
+[![Discord](https://img.shields.io/badge/Discord-Entrar%20na%20comunidade-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/xKfcxPGaPN)
+
+**📊 Estatísticas** e **🐍 Histórico no Github** · ver abaixo ⬇️
+
+</details>
 
 </div>
 
