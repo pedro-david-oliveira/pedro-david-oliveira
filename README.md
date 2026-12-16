@@ -11,18 +11,30 @@ This space presents my professional identity, experience, strategic vision and c
 
 <br>
 
-## 🛠️ Technologies
+## 💻 Languages
 
-<!-- Adjust this list to what you actually use. Icons at https://shields.io and https://simpleicons.org -->
 <kbd>![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=Python&logoColor=ffdd54)</kbd>
 <kbd>![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)</kbd>
 <kbd>![Lua](https://img.shields.io/badge/lua-%232C2D72.svg?style=for-the-badge&logo=lua&logoColor=white)</kbd>
 <kbd>![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)</kbd>
 <kbd>![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)</kbd>
 <kbd>![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logoColor=white)</kbd>
+<kbd>![Rust](https://img.shields.io/badge/rust-%23CE422B.svg?style=for-the-badge&logo=rust&logoColor=white)</kbd>
 <kbd>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</kbd>
 <kbd>![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</kbd>
+<kbd>![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)</kbd>
+<kbd>![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)</kbd>
+<kbd>![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)</kbd>
+
+<br>
+
+## 🛠️ Technologies
+
 <kbd>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)</kbd>
+<kbd>![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)</kbd>
+<kbd>![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)</kbd>
+<kbd>![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)</kbd>
+<kbd>![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)</kbd>
 
 <br>
 
@@ -63,7 +75,9 @@ Get in touch for collaborations, questions or just to chat!
 
 Este espaço apresenta a minha identidade profissional, experiência, visão estratégica e contributos em diversas áreas de atuação.
 
-**🛠️ Tecnologias** · Python, JavaScript, Lua, C, C++, C#, HTML5, CSS3, Git
+**💻 Linguagens** · Python, JavaScript, Lua, C, C++, C#, Rust, HTML5, CSS3, Bash, LaTeX, Markdown
+
+**🛠️ Tecnologias** · Git, .NET, Linux, Bootstrap, SQL
 
 **📬 Contacto** · Fala comigo para colaborações, dúvidas ou só para conversar!
 
