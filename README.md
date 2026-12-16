@@ -23,8 +23,8 @@ This space presents my professional identity, experience, strategic vision and c
 <kbd>![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)</kbd>
 <kbd>![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)</kbd>
 <kbd>![Bash](https://img.shields.io/badge/bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)</kbd>
-<kbd>![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)</kbd>
-<kbd>![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)</kbd>
+<kbd>![LaTeX](https://img.shields.io/badge/latex-3F8F8F?style=for-the-badge&logo=latex&logoColor=white)</kbd>
+<kbd>![Markdown](https://img.shields.io/badge/markdown-083FA1?style=for-the-badge&logo=markdown&logoColor=white)</kbd>
 
 <br>
 
@@ -32,7 +32,7 @@ This space presents my professional identity, experience, strategic vision and c
 
 <kbd>![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)</kbd>
 <kbd>![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)</kbd>
-<kbd>![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)</kbd>
+<kbd>![Linux](https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white)</kbd>
 <kbd>![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)</kbd>
 <kbd>![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)</kbd>
 
