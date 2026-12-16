@@ -50,10 +50,14 @@ This space presents my professional identity, experience, strategic vision and c
 
 ## 📬 Contact
 
+<div align="center">
+
 [<kbd>![Email](https://img.shields.io/badge/Email-contacto%40pedro--oliveira.dev-EA4335?style=for-the-badge&logo=gmail&logoColor=white)</kbd>](mailto:contacto@pedro-oliveira.dev)
 [<kbd>![Discord](https://img.shields.io/badge/Discord-Join%20the%20community-5865F2?style=for-the-badge&logo=discord&logoColor=white)</kbd>](https://discord.gg/xKfcxPGaPN)
 
 Get in touch for collaborations, questions or just to chat!
+
+</div>
 
 <br>
 
