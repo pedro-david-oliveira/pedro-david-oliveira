@@ -38,12 +38,13 @@ This space presents my professional identity, experience, strategic vision and c
 
 <br>
 
-## 📊 Stats
+## 🐍 GitHub History
 
-<p align="center">
-  <img height="180" alt="GitHub stats" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/3-stats.svg" />
-  <img height="180" alt="Most used languages in commits" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
+  <img alt="Snake eating the GitHub contributions" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
+</picture>
 
 <br>
 
@@ -56,13 +57,14 @@ Get in touch for collaborations, questions or just to chat!
 
 <br>
 
-## 🐍 GitHub History
+## 📊 Stats
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
-  <img alt="Snake eating the GitHub contributions" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/output/github-contribution-grid-snake.svg">
-</picture>
+<p align="center">
+  <img height="180" alt="GitHub stats" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/3-stats.svg" />
+  <img height="180" alt="Most used languages in commits" src="https://raw.githubusercontent.com/pedro-david-oliveira/pedro-david-oliveira/main/profile-summary-card-output/tokyonight/2-most-commit-language.svg" />
+</p>
+
+
 
 <br>
 
