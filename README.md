@@ -35,8 +35,6 @@ This space presents my professional identity, experience, strategic vision and c
 <kbd>![Linux](https://img.shields.io/badge/Linux-4A5568?style=for-the-badge&logo=linux&logoColor=white)</kbd>
 <kbd>![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)</kbd>
 <kbd>![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)</kbd>
-<kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="18"/> VS Code</kbd>
-<kbd><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" width="18"/> Visual Studio</kbd>
 
 <br>
 
